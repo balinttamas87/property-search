@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "property-search": {
+      "command": "node",
+      "args": ["packages/mcp-server/build/index.js"],
+      "env": {
+        "DATA_DIR": "./data"
+      }
+    }
+  }
+}
