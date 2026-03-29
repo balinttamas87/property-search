@@ -1,0 +1,20 @@
+{
+  "name": "property-search",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "build:mcp": "npm run build --workspace=packages/mcp-server",
+    "dev:viewer": "npm run dev --workspace=packages/viewer",
+    "format": "prettier --write .",
+    "format:ci": "prettier --check ."
+  },
+  "devDependencies": {
+    "eslint": "^9.39.4",
+    "prettier": "^3.8.1"
+  }
+}
